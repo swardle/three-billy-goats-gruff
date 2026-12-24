@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="parchment" data-font-size="md">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Three Billy Goats Gruff — An Illustrated Norwegian Folk Tale</title>
+  <meta
+    name="description"
+    content="Read the classic Norwegian folk tale of The Three Billy Goats Gruff in a beautifully illustrated five-scene digital storybook."
+  />
+  <meta property="og:title" content="The Three Billy Goats Gruff — An Illustrated Folk Tale" />
+  <meta
+    property="og:description"
+    content="Five original watercolor storybook illustrations and the classic tale of the three Billy Goats Gruff crossing the troll's bridge."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="images/scene-1-three-goats.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@400;500&family=Lora:ital,wght@0,400;0,500;1,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Reading Progress Hairline -->
+  <div class="progress-track" aria-hidden="true">
+    <div id="reading-progress" class="progress-fill"></div>
+  </div>
+
+  <!-- Minimal Storybook Top Bar -->
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a href="#top" class="brand-mark" aria-label="The Three Billy Goats Gruff home">
+        <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <path d="M3 16c3-4 6-6 9-6s6 2 9 6" stroke-linecap="round" />
+          <path d="M5 16v3M12 10v9M19 16v3M2 16h20" stroke-linecap="round" />
+          <path d="M4 21c2.5-1.2 5.5-1.2 8 0s5.5 1.2 8 0" stroke-linecap="round" opacity="0.6" />
+        </svg>
+        <span class="brand-title">Billy Goats Gruff</span>
+      </a>
+
+      <nav class="plate-nav" aria-label="Story plates">
+        <a href="#plate-1" class="plate-link is-active" data-plate="plate-1" title="Plate I: The Valley">I</a>
+        <a href="#plate-2" class="plate-link" data-plate="plate-2" title="Plate II: The Littlest Goat">II</a>
+        <a href="#plate-3" class="plate-link" data-plate="plate-3" title="Plate III: The Second Goat">III</a>
+        <a href="#plate-4" class="plate-link" data-plate="plate-4" title="Plate IV: The Big Billy Goat">IV</a>
+        <a href="#plate-5" class="plate-link" data-plate="plate-5" title="Plate V: The Emerald Meadow">V</a>
+      </nav>
+
+      <div class="reading-controls" role="group" aria-label="Reading preferences">
+        <button
+          type="button"
+          id="btn-font-decrease"
+          class="control-btn"
+          aria-label="Decrease text size"
+          title="Smaller text"
+        >
+          A&minus;
+        </button>
+        <button
+          type="button"
+          id="btn-font-increase"
+          class="control-btn"
+          aria-label="Increase text size"
+          title="Larger text"
+        >
+          A+
+        </button>
+        <button
+          type="button"
+          id="btn-theme-toggle"
+          class="control-btn control-btn--theme"
+          aria-label="Switch to fireside evening reading mode"
+          title="Toggle reading theme"
+        >
+          <span class="theme-icon theme-icon--sun" aria-hidden="true">&#9788;</span>
+          <span class="theme-icon theme-icon--moon" aria-hidden="true">&#9790;</span>
+          <span class="theme-label" id="theme-label">Evening</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="storybook" id="story-main">
+    <!-- Title Page Header -->
+    <section class="title-block reveal">
+      <p class="story-origin">A Classic Norwegian Folk Tale</p>
+      <h1 class="story-title">The Three Billy Goats Gruff</h1>
+      <p class="story-subtitle">
+        Retold in five watercolor plates &amp; four chapters across the fjord bridge
+      </p>
+      <div class="nordic-divider" aria-hidden="true">
+        <span></span>
+        <svg viewBox="0 0 36 16" fill="none" stroke="currentColor" stroke-width="1.3">
+          <path d="M2 8h10M24 8h10" stroke-linecap="round" />
+          <path d="M18 2l5 6-5 6-5-6 5-6z" />
+          <circle cx="18" cy="8" r="1.5" fill="currentColor" stroke="none" />
+        </svg>
+        <span></span>
+      </div>
+    </section>
+
+    <article class="story-flow" aria-label="The Three Billy Goats Gruff illustrated story">
+      <!-- PICTURE 1 -->
+      <figure class="story-plate reveal" id="plate-1" data-index="0">
+        <div class="plate-mat">
+          <button
+            type="button"
+            class="plate-trigger"
+            data-lightbox-index="0"
+            aria-label="Enlarge Plate I: The Three Billy Goats Gruff on the rocky hillside"
+          >
+            <img
+              src="images/scene-1-three-goats.jpg"
+              alt="Three billy goats of small, medium, and large size standing on a dry rocky hillside looking across a wooden bridge over a rushing mountain river toward a lush green meadow"
+              width="1344"
+              height="756"
+              loading="eager"
+              decoding="async"
+            />
+            <span class="plate-zoom-hint" aria-hidden="true">View full plate</span>
+          </button>
+        </div>
+        <figcaption class="plate-caption">
+          <span class="plate-numeral">Plate I</span>
+          <span class="plate-sep" aria-hidden="true">&mdash;</span>
+          <span class="plate-desc">Three brothers gaze across the foaming river toward the sweet green meadow.</span>
+        </figcaption>
+      </figure>
+
+      <!-- PARAGRAPH 1 (Between Picture 1 & Picture 2) -->
+      <section class="story-passage reveal" aria-label="Part One: The Hillside and the Bridge">
+        <p class="story-paragraph">
+          Once upon a time, in a steep Norwegian valley carved by a rushing mountain river, there lived three billy goats whose family name was Gruff. All summer long they had grazed on their dry, stony hillside until scarcely a tender blade of grass remained, while just across the foaming water stretched a sunlit emerald meadow bursting with buttercups and sweet wild clover. Only one narrow wooden bridge spanned the rapids, and beneath its mossy timbers lurked a great, hideous troll—with eyes as wide as saucers, a nose as long as a poker, and a fierce appetite for anyone bold enough to cross.
+        </p>
+      </section>
+
+      <!-- PICTURE 2 -->
+      <figure class="story-plate reveal" id="plate-2" data-index="1">
+        <div class="plate-mat">
+          <button
+            type="button"
+            class="plate-trigger"
+            data-lightbox-index="1"
+            aria-label="Enlarge Plate II: The littlest Billy Goat Gruff meets the troll on the bridge"
+          >
+            <img
+              src="images/scene-2-little-goat.jpg"
+              alt="The tiny white Billy Goat Gruff pausing cautiously on the wooden bridge as a huge mossy Norwegian troll with glowing yellow saucer eyes and a long crooked nose rises from the rushing water below"
+              width="1344"
+              height="756"
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="plate-zoom-hint" aria-hidden="true">View full plate</span>
+          </button>
+        </div>
+        <figcaption class="plate-caption">
+          <span class="plate-numeral">Plate II</span>
+          <span class="plate-sep" aria-hidden="true">&mdash;</span>
+          <span class="plate-desc">&ldquo;Trip, trap!&rdquo; went the littlest goat&rsquo;s hooves above the mossy shadows.</span>
+        </figcaption>
+      </figure>
+
+      <!-- PARAGRAPH 2 (Between Picture 2 & Picture 3) -->
+      <section class="story-passage reveal" aria-label="Part Two: The Littlest Billy Goat Gruff">
+        <p class="story-paragraph">
+          First to brave the crossing was the youngest and smallest Billy Goat Gruff. <em class="sound-cue">Trip, trap! Trip, trap!</em> went his dainty hooves upon the weathered planks. &ldquo;Who&rsquo;s that tripping over my bridge?&rdquo; roared the troll, thrusting his shaggy head and gnarled hands out of the cold spray below. &ldquo;Oh, it is only I, the tiniest Billy Goat Gruff,&rdquo; squeaked the little goat in a voice as thin as river reeds, &ldquo;going up to the hillside to make myself fat.&rdquo; &ldquo;Now I&rsquo;m coming to gobble you up!&rdquo; thundered the troll. &ldquo;Oh no, please don&rsquo;t take me—I&rsquo;m far too small for a meal!&rdquo; pleaded the clever kid. &ldquo;Wait just a moment for the second Billy Goat Gruff; he is ever so much bigger!&rdquo; The greedy troll licked his lips and grunted, &ldquo;Well, be off with you then!&rdquo;—and the littlest goat scampered safely into the sunlit clover.
+        </p>
+      </section>
+
+      <!-- PICTURE 3 -->
+      <figure class="story-plate reveal" id="plate-3" data-index="2">
+        <div class="plate-mat">
+          <button
+            type="button"
+            class="plate-trigger"
+            data-lightbox-index="2"
+            aria-label="Enlarge Plate III: The middle Billy Goat Gruff bargains with the troll"
+          >
+            <img
+              src="images/scene-3-middle-goat.jpg"
+              alt="The medium-sized chestnut Billy Goat Gruff standing calmly on the timber bridge speaking to the mossy troll leaning over the planks, while the tiny white goat grazes in the green meadow behind"
+              width="1344"
+              height="756"
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="plate-zoom-hint" aria-hidden="true">View full plate</span>
+          </button>
+        </div>
+        <figcaption class="plate-caption">
+          <span class="plate-numeral">Plate III</span>
+          <span class="plate-sep" aria-hidden="true">&mdash;</span>
+          <span class="plate-desc">The second Billy Goat Gruff strikes a shrewd bargain while his brother grazes afar.</span>
+        </figcaption>
+      </figure>
+
+      <!-- PARAGRAPH 3 (Between Picture 3 & Picture 4) -->
+      <section class="story-passage reveal" aria-label="Part Three: The Second Billy Goat Gruff">
+        <p class="story-paragraph">
+          A little while later, the second Billy Goat Gruff stepped steadily onto the creaking bridge. <em class="sound-cue">Trip, trap! Trip, trap!</em> rang his firmer hooves across the gorge. &ldquo;Who&rsquo;s that tripping over my bridge?&rdquo; bellowed the troll, clambering half out of the river shadows with his huge eyes gleaming. &ldquo;It is I, the second Billy Goat Gruff,&rdquo; answered the chestnut goat calmly, glancing toward the green meadow where his little brother already feasted. &ldquo;Now I&rsquo;m coming to gobble you up!&rdquo; snarled the troll. &ldquo;Oh, pray do not eat me,&rdquo; said the middle goat shrewdly. &ldquo;Wait just a minute longer for the biggest Billy Goat Gruff—he is twice my size and would make a far grander feast.&rdquo; Tempted once more by greed, the troll growled, &ldquo;Very well—be off with you!&rdquo; and let the second brother pass unharmed.
+        </p>
+      </section>
+
+      <!-- PICTURE 4 -->
+      <figure class="story-plate reveal" id="plate-4" data-index="3">
+        <div class="plate-mat">
+          <button
+            type="button"
+            class="plate-trigger"
+            data-lightbox-index="3"
+            aria-label="Enlarge Plate IV: The Big Billy Goat Gruff charges the troll off the bridge"
+          >
+            <img
+              src="images/scene-4-big-goat-clash.jpg"
+              alt="The giant charcoal-and-ivory Big Billy Goat Gruff charging with huge curved spiral horns across the splintering wooden bridge, tossing the startled mossy troll into the air above the foaming rapids"
+              width="1344"
+              height="756"
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="plate-zoom-hint" aria-hidden="true">View full plate</span>
+          </button>
+        </div>
+        <figcaption class="plate-caption">
+          <span class="plate-numeral">Plate IV</span>
+          <span class="plate-sep" aria-hidden="true">&mdash;</span>
+          <span class="plate-desc">With lowered horns and mountain thunder, the eldest Gruff sends the troll tumbling.</span>
+        </figcaption>
+      </figure>
+
+      <!-- PARAGRAPH 4 (Between Picture 4 & Picture 5) -->
+      <section class="story-passage reveal" aria-label="Part Four: The Big Billy Goat Gruff">
+        <p class="story-paragraph">
+          At last came the great Big Billy Goat Gruff, broad-shouldered, shaggy-maned, and crowned with sweeping spiral horns. <em class="sound-cue sound-cue--loud">TRIP, TRAP! TRIP, TRAP!</em> boomed his mighty hooves, shaking the weathered planks until the bridge groaned from bank to bank. &ldquo;Who&rsquo;s that tramping over my bridge?&rdquo; roared the troll, leaping squarely onto the boards. &ldquo;It is I—the Big Billy Goat Gruff!&rdquo; answered the eldest in a voice like rolling mountain thunder. &ldquo;Now I&rsquo;m coming to gobble you up!&rdquo; shrieked the troll. &ldquo;Well, come along then!&rdquo; cried the Big Billy Goat Gruff. Lowering his massive head, he charged straight across the creaking timbers, met the troll head-on, and tossed him right off the bridge with a tremendous splash into the foaming rapids—never to trouble travelers again.
+        </p>
+      </section>
+
+      <!-- PICTURE 5 -->
+      <figure class="story-plate reveal" id="plate-5" data-index="4">
+        <div class="plate-mat">
+          <button
+            type="button"
+            class="plate-trigger"
+            data-lightbox-index="4"
+            aria-label="Enlarge Plate V: All three Billy Goats Gruff happily feasting in the sunlit emerald meadow"
+          >
+            <img
+              src="images/scene-5-happy-meadow.jpg"
+              alt="All three Billy Goats Gruff resting and happily eating clover and wildflowers together in a sunlit golden-hour emerald meadow overlooking the tranquil river and empty wooden bridge below"
+              width="1344"
+              height="756"
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="plate-zoom-hint" aria-hidden="true">View full plate</span>
+          </button>
+        </div>
+        <figcaption class="plate-caption">
+          <span class="plate-numeral">Plate V</span>
+          <span class="plate-sep" aria-hidden="true">&mdash;</span>
+          <span class="plate-desc">Reunited in golden evening light, the three brothers feast above the quiet bridge.</span>
+        </figcaption>
+      </figure>
+    </article>
+
+    <!-- Traditional Nordic Folk Tale Colophon -->
+    <footer class="story-colophon reveal">
+      <div class="nordic-divider" aria-hidden="true">
+        <span></span>
+        <svg viewBox="0 0 36 16" fill="none" stroke="currentColor" stroke-width="1.3">
+          <path d="M2 8h10M24 8h10" stroke-linecap="round" />
+          <path d="M18 2l5 6-5 6-5-6 5-6z" />
+          <circle cx="18" cy="8" r="1.5" fill="currentColor" stroke="none" />
+        </svg>
+        <span></span>
+      </div>
+      <p class="colophon-closing">Snip, snap, snout&mdash;this tale&rsquo;s told out.</p>
+      <p class="colophon-credit">
+        Adapted from the Norwegian folk tale collected by Peter Christen Asbj&oslash;rnsen &amp; J&oslash;rgen Moe.
+      </p>
+      <a href="#top" class="back-to-top" id="btn-back-to-top">Return to the beginning &uarr;</a>
+    </footer>
+  </main>
+
+  <!-- Full-Screen Plate Lightbox -->
+  <div
+    class="lightbox"
+    id="plate-lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-caption"
+    hidden
+  >
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-stage">
+      <button
+        type="button"
+        class="lightbox-close"
+        id="lightbox-close-btn"
+        aria-label="Close full-screen plate"
+      >
+        &times;
+      </button>
+
+      <div class="lightbox-figure-wrap">
+        <button
+          type="button"
+          class="lightbox-nav lightbox-nav--prev"
+          id="lightbox-prev"
+          aria-label="Previous illustration"
+        >
+          &#8249;
+        </button>
+
+        <figure class="lightbox-figure">
+          <img id="lightbox-img" src="" alt="" />
+          <figcaption id="lightbox-caption" class="lightbox-caption"></figcaption>
+        </figure>
+
+        <button
+          type="button"
+          class="lightbox-nav lightbox-nav--next"
+          id="lightbox-next"
+          aria-label="Next illustration"
+        >
+          &#8250;
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
