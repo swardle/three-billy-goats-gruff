@@ -1,0 +1,12 @@
+{
+  "name": "three-billy-goats-gruff",
+  "version": "1.0.0",
+  "description": "An illustrated Norwegian folk tale website for The Three Billy Goats Gruff",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
